@@ -1,34 +1,95 @@
+/* Page layout */
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
-  margin: 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef2f7;
+  color: #1f2937;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.7;
 }
 
+/* Navigation menu */
 nav {
-  background-color: #333;
-  padding: 10px;
+  background: #0f172a;
+  padding: 14px;
+  border-radius: 10px;
+  text-align: center;
+  color: #64748b;
 }
 
 nav a {
   color: white;
-  margin: 10px;
+  margin: 0 15px;
   text-decoration: none;
 }
 
 nav a:hover {
-  text-decoration: underline;
+  color: #38bdf8;
 }
 
-h1, h2 {
-  color: navy;
+/* Headings and links */
+h1,
+h2 {
+  color: #1e3a8a;
 }
 
+h1 {
+  text-align: center;
+}
+
+h2 {
+  border-bottom: 3px solid #38bdf8;
+  padding-bottom: 5px;
+}
+
+a {
+  color: #2563eb;
+}
+
+/* Profile photo */
+img {
+  display: block;
+  margin: 15px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px #0004;
+}
+
+/* Table */
 table {
-  width: 50%;
+  width: 100%;
   border-collapse: collapse;
+  background: white;
 }
 
-table, th, td {
-  border: 1px solid black;
+th,
+td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background: #1e3a8a;
+  color: white;
+}
+
+/* Contact form */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input,
+textarea {
   padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+input[type="submit"] {
+  background: #1e3a8a;
+  color: white;
+  cursor: pointer;
 }
