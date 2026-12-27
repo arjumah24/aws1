@@ -126,3 +126,9 @@ footer {
   font-size: 14px;
   color: #c9a44c;
 }
+/* AJ logo */
+img[src="aj.svg"] {
+  width: 90px;
+  height: 90px;
+  object-position: center;
+}
