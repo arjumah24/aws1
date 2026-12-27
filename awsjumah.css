@@ -109,3 +109,11 @@ input[type="submit"] {
   font-weight: bold;
   cursor: pointer;
 }
+/* Small round photo */
+img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+}
